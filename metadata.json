@@ -1,0 +1,7 @@
+{
+  "name": "The Laundry Room - Premium Laundromat",
+  "description": "A high-performance, conversion-focused website for The Laundry Room, a professional laundromat in Claremont, Cape Town, designed to drive WhatsApp inquiries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
